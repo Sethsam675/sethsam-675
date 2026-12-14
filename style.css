@@ -163,3 +163,9 @@ header.show-nav { opacity: 1; pointer-events: auto; transform: translateY(0); }
   .web-shots { grid-template-columns: 1fr 1fr; }
   .web-shots a.phone { display: none; }
 }
+
+/* Brand logo in header */
+header h1.site-logo { line-height: 0; }
+header h1.site-logo a { display: inline-block; }
+header h1.site-logo img { display: block; height: 56px; width: auto; max-width: 100%; }
+@media (max-width: 768px) { header h1.site-logo img { height: 44px; } }
