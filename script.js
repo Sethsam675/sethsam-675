@@ -102,3 +102,12 @@ if (proposalForm) {
     if (status) status.textContent = 'Your email app should open with the enquiry prepared.';
   });
 }
+document.querySelectorAll('[data-package]').forEach(button => {
+  button.addEventListener('click', () => {
+    const service = document.querySelector('#service');
+    const message = document.querySelector('#message');
+    if (service) service.value = button.dataset.package;
+    if (message && !message.value) message.value = `I would like a quote for the ${button.dataset.package} package.\n\nDetails: `;
+    setTimeout(() => document.querySelector('#name')?.focus({ preventScroll: true }), 400);
+  });
+});

@@ -169,3 +169,13 @@ header h1.site-logo { line-height: 0; }
 header h1.site-logo a { display: inline-block; }
 header h1.site-logo img { display: block; height: 56px; width: auto; max-width: 100%; }
 @media (max-width: 768px) { header h1.site-logo img { height: 44px; } }
+
+/* Service packages */
+.packages-section { padding: 2rem; border-radius: 24px; }
+.package-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.package-card { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.4rem; border: 1px solid var(--line); border-radius: 18px; background: var(--glass-soft); }
+.package-card h3 { margin: 0; color: var(--text); font-size: 1.2rem; }
+.package-card p { margin: 0; }
+.package-card ul { margin: 0.25rem 0 0; padding-left: 1.1rem; display: grid; gap: 0.35rem; }
+.package-price { margin-top: auto !important; padding-top: 0.6rem; color: var(--text); font-weight: 800; }
+.package-card .button { text-align: center; }
