@@ -11,6 +11,7 @@ lightboxLinks.forEach(link => {
     lightbox.className = 'lightbox-modal';
     lightbox.setAttribute('role', 'dialog');
     lightbox.setAttribute('aria-modal', 'true');
+    lightbox.setAttribute('aria-label', 'Enlarged image');
     image.src = link.href;
     image.alt = link.querySelector('img')?.alt || 'Enlarged portfolio image';
     closeButton.className = 'close';
@@ -24,12 +25,14 @@ lightboxLinks.forEach(link => {
 
     const handleKeydown = event => {
       if (event.key === 'Escape') closeLightbox();
+      if (event.key === 'Tab') { event.preventDefault(); closeButton.focus(); }
     };
 
     const closeLightbox = () => {
       lightbox.remove();
       document.body.style.overflow = '';
       document.removeEventListener('keydown', handleKeydown);
+      link.focus();
     };
 
     closeButton.addEventListener('click', closeLightbox);
@@ -64,9 +67,16 @@ const navUl = document.querySelector('nav ul');
 
 if (hamburger && navUl) {
   hamburger.setAttribute('aria-expanded', 'false');
+  navUl.id = navUl.id || 'site-menu';
+  hamburger.setAttribute('aria-controls', navUl.id);
   hamburger.addEventListener('click', () => {
     const isOpen = navUl.classList.toggle('open');
     hamburger.setAttribute('aria-expanded', String(isOpen));
+  });
+  const closeMenu = () => { navUl.classList.remove('open'); hamburger.setAttribute('aria-expanded', 'false'); };
+  navUl.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && navUl.classList.contains('open')) { closeMenu(); hamburger.focus(); }
   });
 }
 
