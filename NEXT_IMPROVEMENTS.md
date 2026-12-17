@@ -23,7 +23,7 @@ Last reviewed: 17 December 2026. Work through the open items in order.
 - [x] Add a short explanation below each design or gallery category.
 - [x] Add a contact link below the gallery and design sections.
 - [x] Check every image on mobile and desktop screens.
-- [ ] Merge Gallery and Graphic Designs into one "Our Work" page (optional; shortens the menu).
+- [x] Merge Gallery and Graphic Designs into one "Our Work" page (optional; shortens the menu).
 
 ## Phase 3: Improve Accessibility and Structure
 
@@ -43,7 +43,7 @@ Last reviewed: 17 December 2026. Work through the open items in order.
 - [x] `sitemap.xml` and `robots.txt`.
 - [x] One clear `<h1>` per page.
 - [x] Page titles describe their content.
-- [ ] Use the Tech Revive logo or a branded banner as the Open Graph share image.
+- [x] Use the Tech Revive logo or a branded banner as the Open Graph share image.
 - [ ] Create a Google Business Profile for Tech Revive Developers PNG.
 
 ## Phase 5: Improve Contact and Conversion
@@ -52,7 +52,7 @@ Last reviewed: 17 December 2026. Work through the open items in order.
 - [x] WhatsApp and email floating buttons on every page.
 - [x] Response-time message.
 - [x] Specific service deliverables and a request process.
-- [ ] Add simple service packages (monthly IT support, website + hosting + email, network/cabling job) with a "Request a quote" button.
+- [x] Add simple service packages (monthly IT support, website + hosting + email, network/cabling job) with a "Request a quote" button.
 - [ ] Add client testimonials and logos (with permission).
 - [ ] Replace the "Social Media" footer column with real business social links, or rename it "Contact".
 
